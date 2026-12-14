@@ -80,3 +80,12 @@ For vehicle commands, enable the relevant MQTT/Home Assistant discovery and vehi
 ## License
 
 MIT.
+
+## 📱 Overdrive Mobile: Android app
+
+This repository also hosts **Overdrive Mobile**, a native Android app for controlling and monitoring your BYD through
+OverDrive. It has a live dashboard, home-screen widgets, live cameras, clips, charging and trips, and colour themes.
+
+**[See the app, download it and read the guides →](android-app/)**
+
+The app is separate from this Home Assistant integration; you don't need one to use the other.
